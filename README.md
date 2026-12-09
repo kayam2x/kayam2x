@@ -1,6 +1,6 @@
 # Kayam Dhungana
 
-I build AI that shows its sources.
+I Build & Lab with AI 
 
 ## LabelLens
 
@@ -14,8 +14,8 @@ Answers questions about FDA drug labels, cites the source section for every sent
 
 ## Currently
 
+- Labbing with AI
 - Fixing LabelLens on cross-drug questions
-- Launching Loud Brain Co.
 - Designing Wickem's SS26 Drop 01
 
 ## Contact
