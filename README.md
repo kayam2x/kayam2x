@@ -1,6 +1,6 @@
 # Kayam Dhungana
 
-AI that cites its sources and admits when it doesn't know. Health + RAG + evals. Future neurosurgeon.
+AI that labs in the medical field. Health + AI + Hedge Fund. Future neurosurgeon.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=0d1117)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white&labelColor=0d1117)
