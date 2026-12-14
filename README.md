@@ -18,7 +18,7 @@ The README lists the limitations. LabelLens still struggles with cross-drug ques
 
 ## Background
 
-Eagle Scout. Emergency department volunteer. Built a biomarker literature pipeline for a hospital research team. Active Virginia Pharmacy Technician Trainee. Working through the Google Data Analytics Certificate (courses 1 to 4 of 8 done).
+Built a biomarker literature pipeline for a hospital research team
 
 ## Contact
 
