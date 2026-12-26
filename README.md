@@ -10,61 +10,64 @@
 
 ## Featured projects
 
-<table>
-<tr>
-<td width="46%" valign="middle"><a href="https://github.com/kayam2x/labellens"><img src="assets/labellens-card.svg" alt="LabelLens. Public research prototype. 86.2% recall@8 on 240 questions. Python, FastAPI, Qdrant." width="340"></a></td>
-<td width="54%" valign="middle">
+<a href="https://github.com/kayam2x/labellens"><img align="left" src="assets/labellens-card.svg" alt="LabelLens. Public research prototype. 86.2% recall@8 on 240 questions. Python, FastAPI, Qdrant." width="368"></a>
 
 ### [LabelLens](https://github.com/kayam2x/labellens)
-**Public.** Cited answers over **500 FDA drug labels**, or a refusal when they don't say.
 
-Hybrid retrieval · cross-encoder reranking · sentence-level verification · local model. 30 of 30 unanswerable questions refused.
+Answers questions about 500 FDA drug labels with a cited source for every sentence, or says the labels don't cover it. Public research prototype.
 
-</td>
-</tr>
-<tr>
-<td width="54%" valign="middle">
+- Hybrid BM25 and dense retrieval, then cross-encoder reranking
+- Sentence-level verification against the cited label text
+- Runs on a local model and refused 30 of 30 unanswerable questions
+
+<br clear="all">
+
+<img align="right" src="assets/billaudit-card.svg" alt="BillAudit. Private, in development. No LLM inside the verifier. CMS PFS, HCPCS, NCCI." width="368">
 
 ### BillAudit
-**Private, in development.** Medical billing and coding checks against **CMS Physician Fee Schedule, HCPCS, and NCCI**.
 
-Deterministic verification, exact decimal arithmetic, no LLM inside. Built on synthetic billing data.
+Flags medical billing and coding discrepancies against public CMS data. Private and in development.
 
-</td>
-<td width="46%" valign="middle" align="right"><img src="assets/billaudit-card.svg" alt="BillAudit. Private, in development. No LLM inside the verifier. CMS PFS, HCPCS, NCCI." width="340"></td>
-</tr>
-</table>
+- CMS Physician Fee Schedule, HCPCS, and NCCI
+- Deterministic verifier with exact decimal arithmetic, no LLM inside
+- Built and tested on synthetic billing data
 
-<div align="center">
+<br clear="all">
 
-<img src="assets/pipeline.svg" alt="LabelLens pipeline: query, hybrid search, rerank, verify, then a cited answer or a refusal." width="580">
+<picture>
+<source media="(max-width: 600px)" srcset="assets/pipeline.svg">
+<img src="assets/pipeline-wide.svg" alt="LabelLens pipeline: query, search, rerank, verify, then a cited answer or a refusal." width="100%">
+</picture>
 
-<img src="assets/research-card.svg" alt="Research since September 2026 at Children's National in Dr. Ljubica Caldovic's research group: AI-assisted PubMed screening for TBI and HIE." width="600">
+<a href="https://github.com/kayam2x/labellens"><img src="assets/labellens-ui.svg" alt="LabelLens answering a dosage question with the cited label section highlighted in the source panel." width="100%"></a>
 
-</div>
+## Research
 
-<div align="center">
+<picture>
+<source media="(max-width: 600px)" srcset="assets/research-mobile.svg">
+<img src="assets/research-wide.svg" alt="Since September 2026: AI-assisted PubMed screening for TBI and HIE in Dr. Ljubica Caldovic's research group at Children's National." width="100%">
+</picture>
 
-<a href="https://github.com/kayam2x/labellens"><img src="assets/labellens-citation.png" alt="LabelLens answering a dosage question with the cited label section highlighted in the source panel." width="720"></a>
+## Stack
 
-</div>
+<b>Languages</b><br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=0d1117&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&labelColor=0d1117&logo=typescript&logoColor=white" alt="TypeScript">
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<b>AI / ML</b><br>
+<img src="https://img.shields.io/badge/sentence--transformers-FF9D00?style=flat-square&labelColor=0d1117&logo=huggingface&logoColor=white" alt="sentence-transformers"> <img src="https://img.shields.io/badge/Ollama-1f2937?style=flat-square&labelColor=0d1117&logo=ollama&logoColor=white" alt="Ollama">
+<br>
 
-<sub><b>Languages</b></sub><br><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=0d1117&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&labelColor=0d1117&logo=typescript&logoColor=white" alt="TypeScript"><br>
-<sub><b>AI / ML</b></sub><br><img src="https://img.shields.io/badge/sentence--transformers-FF9D00?style=flat-square&labelColor=0d1117&logo=huggingface&logoColor=white" alt="sentence-transformers"> <img src="https://img.shields.io/badge/Ollama-1f2937?style=flat-square&labelColor=0d1117&logo=ollama&logoColor=white" alt="Ollama"><br>
-<sub><b>Retrieval</b></sub><br><img src="https://img.shields.io/badge/BM25-2dd4bf?style=flat-square&labelColor=0d1117" alt="BM25"> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&labelColor=0d1117&logo=qdrant&logoColor=white" alt="Qdrant">
+<b>Retrieval</b><br>
+<img src="https://img.shields.io/badge/BM25-2dd4bf?style=flat-square&labelColor=0d1117" alt="BM25"> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&labelColor=0d1117&logo=qdrant&logoColor=white" alt="Qdrant">
+<br>
 
-</td>
-<td width="50%" valign="top">
+<b>Backend / Frontend</b><br>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&labelColor=0d1117&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&labelColor=0d1117&logo=nextdotjs&logoColor=white" alt="Next.js">
+<br>
 
-<sub><b>Backend / Frontend</b></sub><br><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&labelColor=0d1117&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&labelColor=0d1117&logo=nextdotjs&logoColor=white" alt="Next.js"><br>
-<sub><b>Testing / Tools</b></sub><br><img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&labelColor=0d1117&logo=pytest&logoColor=white" alt="pytest"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&labelColor=0d1117&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&labelColor=0d1117&logo=github&logoColor=white" alt="GitHub">
-
-</td>
-</tr>
-</table>
+<b>Testing / Tools</b><br>
+<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&labelColor=0d1117&logo=pytest&logoColor=white" alt="pytest"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&labelColor=0d1117&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&labelColor=0d1117&logo=github&logoColor=white" alt="GitHub">
+<br>
 
 <sub>Recently completed: Google AI Essentials (Google, Aug 2026) · MATLAB Onramp (MathWorks, Dec 2026)</sub>
