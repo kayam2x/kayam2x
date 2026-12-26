@@ -12,7 +12,7 @@
 
 <a href="https://github.com/kayam2x/labellens"><img align="left" src="assets/labellens-card.svg" alt="LabelLens. Public research prototype. 86.2% recall@8 on 240 questions. Python, FastAPI, Qdrant." width="368"></a>
 
-### [LabelLens](https://github.com/kayam2x/labellens)
+### LabelLens
 
 Answers questions about 500 FDA drug labels with a cited source for every sentence, or says the labels don't cover it. Public research prototype.
 
@@ -36,7 +36,7 @@ Flags medical billing and coding discrepancies against public CMS data. Private 
 
 <picture>
 <source media="(max-width: 600px)" srcset="assets/pipeline.svg">
-<img src="assets/pipeline-wide.svg" alt="LabelLens pipeline: query, search, rerank, verify, then a cited answer or a refusal." width="100%">
+<img src="assets/pipeline-full.svg" alt="LabelLens pipeline: query, search, rerank, verify, then a cited answer or a refusal." width="100%">
 </picture>
 
 <a href="https://github.com/kayam2x/labellens"><img src="assets/labellens-ui.svg" alt="LabelLens answering a dosage question with the cited label section highlighted in the source panel." width="100%"></a>
@@ -45,7 +45,7 @@ Flags medical billing and coding discrepancies against public CMS data. Private 
 
 <picture>
 <source media="(max-width: 600px)" srcset="assets/research-mobile.svg">
-<img src="assets/research-wide.svg" alt="Since September 2026: AI-assisted PubMed screening for TBI and HIE in Dr. Ljubica Caldovic's research group at Children's National." width="100%">
+<img src="assets/research-band.svg" alt="Since September 2026: AI-assisted PubMed screening for TBI and HIE in Dr. Ljubica Caldovic's research group at Children's National." width="100%">
 </picture>
 
 ## Stack
