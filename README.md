@@ -10,19 +10,18 @@
 
 ## Featured projects
 
-<a href="https://github.com/kayam2x/labellens"><img align="left" src="assets/labellens-card.svg" alt="LabelLens. Public research prototype. 86.2% recall@8 on 240 questions. Python, FastAPI, Qdrant." width="368"></a>
+<picture>
+<source media="(max-width: 600px)" srcset="assets/projects-stack.svg">
+<img src="assets/projects-row.svg" alt="LabelLens, public research prototype, 86.2% recall@8 on 240 questions, Python, FastAPI, Qdrant. BillAudit, private and in development, no LLM inside the verifier, CMS PFS, HCPCS, NCCI." width="100%">
+</picture>
 
-### LabelLens
+### [LabelLens](https://github.com/kayam2x/labellens)
 
 Answers questions about 500 FDA drug labels with a cited source for every sentence, or says the labels don't cover it. Public research prototype.
 
 - Hybrid BM25 and dense retrieval, then cross-encoder reranking
 - Sentence-level verification against the cited label text
 - Runs on a local model and refused 30 of 30 unanswerable questions
-
-<br clear="all">
-
-<img align="right" src="assets/billaudit-card.svg" alt="BillAudit. Private, in development. No LLM inside the verifier. CMS PFS, HCPCS, NCCI." width="368">
 
 ### BillAudit
 
@@ -31,8 +30,6 @@ Flags medical billing and coding discrepancies against public CMS data. Private 
 - CMS Physician Fee Schedule, HCPCS, and NCCI
 - Deterministic verifier with exact decimal arithmetic, no LLM inside
 - Built and tested on synthetic billing data
-
-<br clear="all">
 
 <picture>
 <source media="(max-width: 600px)" srcset="assets/pipeline.svg">
@@ -44,7 +41,7 @@ Flags medical billing and coding discrepancies against public CMS data. Private 
 ## Research
 
 <picture>
-<source media="(max-width: 600px)" srcset="assets/research-mobile.svg">
+<source media="(max-width: 600px)" srcset="assets/research-compact.svg">
 <img src="assets/research-band.svg" alt="Since September 2026: AI-assisted PubMed screening for TBI and HIE in Dr. Ljubica Caldovic's research group at Children's National." width="100%">
 </picture>
 
