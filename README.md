@@ -4,7 +4,7 @@
 
 ### Teaching retrieval systems to say "I&nbsp;don't&nbsp;know."<br>Still learning the same lesson&nbsp;myself.
 
-[![Email](https://img.shields.io/badge/Email-Kayam4kd%40gmail.com-2dd4bf?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:Kayam4kd@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-kayam--dhungana-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/kayam-dhungana)
+[![Email](https://img.shields.io/badge/Email-kayam2x%40gmail.com-2dd4bf?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:kayam2x@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-kayam--dhungana-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/kayam-dhungana)
 
 </div>
 
